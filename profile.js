@@ -9,29 +9,28 @@ window.PROFILE = {
     "soft": "#F2F3F5",
     "accent": "#DDDE34"
   },
-  "name": "Tony Evans",
-  "title": "Cybersecurity Instructor | GRC | Security Awareness | CRISC",
-  "location": "Lithonia, GA",
-  "tagline": "I teach and mentor the next generation of cybersecurity professionals while managing Governance, Risk, and Compliance (GRC) initiatives, including security awareness programs, Data Loss Prevention (DLP) monitoring, and third-party vendor risk assessments.",
+  "name": "Yanibell Tiburcio Ramirez",
+  "title": "Cybersecurity Student ",
+  "location": "Atlanta, GA",
+  "tagline": "I am a currently stsudent persuing a major Cybersecurity at Strayer University.",
   "links": {
-    "email": "tonyaevansjr@gmail.com",
+    "email": "yanibelltr@gmail.com",
     "github": "",
-    "linkedin": "https://www.linkedin.com/in/tonyaevansjr/"
+    "linkedin": "https://www.linkedin.com/in/yanibell-tiburcio-ramirez-a607a6205/"
   },
   "aboutHeadline": "",
   "about": [
-    "As an Information Security Analyst Consultant, I have achieved a 98% client satisfaction rate managing compliance initiatives across SOC 2, ISO 27001, PCI DSS, and HIPAA frameworks. I have also successfully reduced phishing susceptibility by 70% through strategic awareness campaigns.",
     "My role as a Cybersecurity Instructor allows me to shape the next generation of security professionals, achieving an 80% certification pass rate and 95% retention through innovative, hands-on teaching methods."
   ],
   "projects": [
     {
-      "name": "Governance Program Design",
-      "lane": "Govern",
-      "summary": "Group capstone (with Adepoju and Awoye): a security governance program for a case-study company, covering the problem statement, scope, vision and mission, and current state.",
+      "name": "Coding",
+      "lane": "coding",
+      "summary": "In this class I created my own application that can count a story using the information of the user.",
       "files": [
         {
-          "label": "Final paper",
-          "url": "https://drive.google.com/file/d/1im3WNLGuKB_MUP2s6ZgdNo-ScmYR2xwz/view?usp=sharing"
+          "label": "Final code",
+          "url": "https://drive.google.com/file/d/1njTGLzZmQlwvxq4lmxmWwiIgPG10uSW1/view?usp=sharing"
         }
       ]
     },
